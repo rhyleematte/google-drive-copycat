@@ -1,0 +1,79 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "sofia",
+      "display_name": "Sofia Chen",
+      "password_hash": "$2a$10$ujWZgsqDmcq5L9Ze7c6RXuXJW4NkoXhFYCAnb8qFK6iu3VnOUnF/2",
+      "avatar_color": "#8b5cf6",
+      "created_at": "2026-06-04T12:43:37.229Z"
+    },
+    {
+      "id": 2,
+      "username": "alex",
+      "display_name": "Alex Rivera",
+      "password_hash": "$2a$10$ujWZgsqDmcq5L9Ze7c6RXuXJW4NkoXhFYCAnb8qFK6iu3VnOUnF/2",
+      "avatar_color": "#06b6d4",
+      "created_at": "2026-06-04T12:43:37.229Z"
+    },
+    {
+      "id": 3,
+      "username": "jordan",
+      "display_name": "Jordan Park",
+      "password_hash": "$2a$10$ujWZgsqDmcq5L9Ze7c6RXuXJW4NkoXhFYCAnb8qFK6iu3VnOUnF/2",
+      "avatar_color": "#f59e0b",
+      "created_at": "2026-06-04T12:43:37.229Z"
+    }
+  ],
+  "documents": [
+    {
+      "id": "033a8838-2eea-487d-830f-283c306d6a37",
+      "title": "hello alex",
+      "content": "<p>askdasdnbabababababahhahahah</p>",
+      "owner_id": 1,
+      "created_at": "2026-06-04T12:43:41.385Z",
+      "updated_at": "2026-06-04T12:58:06.160Z"
+    },
+    {
+      "id": "7ee4b3fa-4f2e-4a67-b664-e4d0f52aa3e3",
+      "title": "README",
+      "content": "<p>��# n8n-a </p>",
+      "owner_id": 1,
+      "created_at": "2026-06-04T12:46:07.939Z",
+      "updated_at": "2026-06-04T12:51:02.339Z"
+    },
+    {
+      "id": "e75af763-4ed7-40c9-980b-19a01d1e3056",
+      "title": "Untitled Document",
+      "content": "<p>kjawakjsndasnda,msdna,msdnasd,</p>",
+      "owner_id": 1,
+      "created_at": "2026-06-04T12:56:51.618Z",
+      "updated_at": "2026-06-04T12:56:55.874Z"
+    }
+  ],
+  "shares": [
+    {
+      "id": 1,
+      "document_id": "7ee4b3fa-4f2e-4a67-b664-e4d0f52aa3e3",
+      "user_id": 2,
+      "permission": "edit",
+      "created_at": "2026-06-04T12:47:08.175Z"
+    },
+    {
+      "id": 2,
+      "document_id": "033a8838-2eea-487d-830f-283c306d6a37",
+      "user_id": 2,
+      "permission": "edit",
+      "created_at": "2026-06-04T12:57:42.979Z"
+    }
+  ],
+  "sessions": [
+    {
+      "token": "f5ba9864-78e8-49e0-a154-915db44577cf",
+      "user_id": 2,
+      "created_at": "2026-06-04T12:57:50.691Z",
+      "expires_at": "2026-06-05T12:57:50.691Z"
+    }
+  ],
+  "_nextShareId": 3
+}
